@@ -96,13 +96,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - distro: debian12
+          - distro: bookworm
             image: debian:bookworm-slim
-          - distro: debian13
+          - distro: trixie
             image: debian:trixie-slim
-          - distro: ubuntu24.04
+          - distro: noble
             image: ubuntu:24.04
-          - distro: ubuntu26.04
+          - distro: resolute
             image: ubuntu:26.04
     container:
       image: ${{ matrix.image }}
